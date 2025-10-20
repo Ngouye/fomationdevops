@@ -36,7 +36,7 @@ Ce projet couvre plusieurs technologies et concepts :
 
 ## 📂 **Structure du Dépôt**
 ```bash
-📦 donaldte
+📦 ngouye
 ├── 📝 linux-command.txt      # Liste des commandes Linux utiles
 ├── 🛠️ shell-scripts/        # Scripts Shell pour l'automatisation
 ├── ☁️ aws/                   # Configurations et guides AWS
@@ -67,7 +67,7 @@ Ce projet couvre plusieurs technologies et concepts :
 ---
 
 ## 📸 **Aperçu**
-![DevOps Workflow](https://raw.githubusercontent.com/donaldte/Formation-Devops/refs/heads/main/devops%20workflow.png)
+![DevOps Workflow](https://raw.githubusercontent.com/ngouye/Formation-Devops/refs/heads/main/devops%20workflow.png)
 
 ---
 
@@ -81,7 +81,7 @@ Nous encourageons les contributions ! Voici comment tu peux aider :
 
 ## ⚡ **Auteur**
 👤 **Donald Tedom**
-- 🔗 [GitHub](https://github.com/donaldte)
+- 🔗 [GitHub](https://github.com/ngouye)
 - 📧 donaldtedom0@gmail.com
 
 ---
