@@ -50,8 +50,8 @@ Ce projet couvre plusieurs technologies et concepts :
 ## 📖 **Comment Utiliser Ce Dépôt**
 1. **Cloner le projet** :
    ```bash
-   git clone https://github.com/donaldte/donaldte.git
-   cd donaldte
+   git clone https://github.com/Ngouye/fomationdevops.git
+   cd ngouye
    ```
 2. **Explorer les dossiers** :
    - 📜 `linux-command.txt` → Commandes Linux essentielles
@@ -80,9 +80,9 @@ Nous encourageons les contributions ! Voici comment tu peux aider :
 ---
 
 ## ⚡ **Auteur**
-👤 **Donald Tedom**
+👤 **Ngouye GNING**
 - 🔗 [GitHub](https://github.com/ngouye)
-- 📧 donaldtedom0@gmail.com
+- 📧 gningngouye2001@gmail.com
 
 ---
 
